@@ -1,0 +1,16 @@
+{
+  "name": "sports-festival-scoreboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "학교 체육대회 실시간 점수판 (학년·반별 합산 순위 + 종목별 순위 자동배점·직접 점수 입력)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build:config": "node scripts/inject-config.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
